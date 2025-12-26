@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "IRRecv"
+		},
+		{
+			"path": "../../Downloads/IRremoteESP8266-master"
+		}
+	],
+	"settings": {}
+}
